@@ -29,9 +29,8 @@ here, SQLALCHEMY_DATABASE_URI informs the sqlalchemy about the database that our
 - ///     -> refers to current directory(location where the database file will be stored)
 - blog.db  -> name of the database
 
-Now, we can create the database as follows:
-- go the python console by typing python in your terminal
-- import db from blog
+Now, to create the database, go the python console by typing python in your terminal and do the following
+- from blog import db
 - db.create_all()
 
 after you enter the command, you should see a file name blog.db created in your blog directory
