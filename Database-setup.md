@@ -33,19 +33,6 @@ Now, to create the database, go the python console by typing python in your term
 - from blog import db
 - db.create_all()
 
-after you enter the command, you should see a file name blog.db created in your blog directory
-
-```python
-├── blog
-│   ├── blog.db
-│   ├── __init__.py
-│   ├── routes.py
-│   └── templates
-│       ├── about.html
-│       └── home.html
-├── run.py
-
-``` 
 
 The advantage of using sqlalchemy is that is you can switch between any database just by changing the SQLACHEMY_DATABASE_URI.
 
