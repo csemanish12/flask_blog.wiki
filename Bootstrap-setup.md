@@ -53,6 +53,7 @@ templates/about.html
 </body>
 </html>
 ```
+# Template Inheritance
 We have successfully added bootstrap in our application but there is still a problem.
 
 As we can see here, there are lots of code that are same for both home.html and about.html and this is not good as we have to change the same code at two different places. There is a concept called DRY(don't repeat yourself). We can achieve this by creating a layout.html file which will have common code required for all the html files and other html files will extend this layout file.
