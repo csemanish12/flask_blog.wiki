@@ -1,6 +1,6 @@
 ## User Registration
 
-Create a class Registration which inherits from Sqlalchemy's Model.
+Create a class User which inherits from Sqlalchemy's Model.
 We will define all the models(Tables) needed for our project in models.py file in blog package
 
 ```python
@@ -26,3 +26,34 @@ open python console by entering python in the terminal and enter the following c
 db.create_all() will create a table named "user(the name will be in lowercase)" in our database.
 
 ### Note: for db.create_all() to work, you need to import all the class for which you want to create a table
+
+
+## Creating User forms
+Now that we have user model, we need to create a form so that user can sign up. Instead of creating form manually, we will use WTForms to make our task easier
+
+### WTforms:
+- WTForms is a flexible forms validation and rendering library for Python web development.
+- It can work with whatever web framework and template engine you choose.
+- It supports data validation, CSRF protection, internationalization (I18N)
+
+Install wtform using pip
+```python
+pip install wtforms
+```
+Now that we have installed wtform, we will create forms.py in our blog package to add all the forms needed for our project
+
+blog/forms.py
+```python
+from flask_wtf import FlaskForm
+from wtforms import StringField, PasswordField, SubmitField
+from wtforms.validators import DataRequired, Length, Email, ValidationError
+from blog.models import User
+
+
+class RegistrationForm(FlaskForm):
+    username = StringField('Username', validators=[DataRequired(), Length(min=2, max=30)])
+    email = StringField('Email', validators=[DataRequired(), Email()])
+    password = PasswordField('Password', validators=[DataRequired()])
+    confirm_password = PasswordField('Confirm Password', validators=[DataRequired()])
+    submit = SubmitField('Sign Up')
+```
