@@ -57,3 +57,61 @@ class RegistrationForm(FlaskForm):
     confirm_password = PasswordField('Confirm Password', validators=[DataRequired()])
     submit = SubmitField('Sign Up')
 ```
+
+We have our user model and registration form but we don't have any route established for registering users.
+we will create a new route so that users can registers to our application
+
+we will update our routes.py to include a route for register 
+
+blog/routes.py
+```python
+from blog.forms import RegistrationForm
+.
+.
+.
+
+@app.route("/registration")
+def register():
+    form = RegistrationForm()
+    return render_template('register.html', form=form)
+```
+
+we can see that we are returning register.html file, but we donot have register.html file as of now. Lets create register.html file
+
+```html
+{% extends 'layout.html' %}
+{% block content %}
+<div class="content-section">
+    <form method="POST" action="">
+        {{ form.hidden_tag() }}
+        <fieldset class="form-group">
+            <legend>Join Today</legend>
+            <div class="form-group">
+                {{ form.username.label(class="form-control-label") }}
+                {{ form.username(class="form-control form-control-lg") }}
+            </div>
+
+            <div class="form-group">
+                {{ form.email.label(class="form-control-label") }}
+                {{ form.email(class="form-control form-control-lg") }}
+            </div>
+
+            <div class="form-group">
+                {{ form.password.label(class="form-control-label") }}
+                {{ form.password(class="form-control form-control-lg") }}
+            </div>
+
+            <div class="form-group">
+                {{ form.confirm_password.label(class="form-control-label") }}
+                {{ form.confirm_password(class="form-control form-control-lg") }}
+            </div>
+
+        </fieldset>
+        <div class="form-group">
+            {{ form.submit(class="btn btn-outline-info") }}
+        </div>
+    </form>
+</div>
+
+{% endblock content %}
+``` 
