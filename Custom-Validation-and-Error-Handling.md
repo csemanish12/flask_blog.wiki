@@ -98,7 +98,7 @@ We will do the same for rest of the form fields and our register.html will look 
 ```
 
 
-# Common Validations
+# Custom Validations
 Our registration is working fine but there is an issue. If the user tries to register twice using same username or email, we are not  showing those errors(since username and email are unique for User Model)
 
 let update our RegistrationForm in forms.py as
@@ -133,7 +133,8 @@ class RegistrationForm(FlaskForm):
 
 here, 
 - we have added an addition validation in confirm password field(as password and confirm password must be same)
-- we have added two new methods:- validate_username and validate_email which checks if the user has already been added in database with the give username or email. 
+- we have added two new methods:- validate_username and validate_email which checks if the user has already been added in database with the give username or email.
+- these methods are called custom validations 
 
 
 Implementation can be found over this [commit](https://github.com/csemanish12/flask_blog/commit/5778bcf8d64752617e8340f834d7526ee8290f9b)
