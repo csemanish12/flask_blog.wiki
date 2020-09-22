@@ -14,6 +14,10 @@ class User(db.Model):
     image_file = db.Column(db.String(20), nullable=False, default='default.jpg')
     password = db.Column(db.String(60), nullable=False)
 ```
+Note: We need to install email-validator so that our form can validate email
+```python
+pip install email-validator
+```
 inheriting Model allows sqlalchemy to interact with  a table against the class User.
 
 Now, we need to create a table in the database that resembles our class User
