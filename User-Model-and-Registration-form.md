@@ -1,4 +1,4 @@
-## User Registration
+# User model
 
 Create a class User which inherits from Sqlalchemy's Model.
 We will define all the models(Tables) needed for our project in models.py file in blog package
@@ -38,7 +38,7 @@ Now that we have user model, we need to create a form so that user can sign up. 
 
 Install wtform using pip
 ```python
-pip install wtforms
+pip install flask-wtforms
 ```
 Now that we have installed wtform, we will create forms.py in our blog package to add all the forms needed for our project
 
@@ -76,42 +76,4 @@ def register():
     return render_template('register.html', form=form)
 ```
 
-we can see that we are returning register.html file, but we donot have register.html file as of now. Lets create register.html file
-
-```html
-{% extends 'layout.html' %}
-{% block content %}
-<div class="content-section">
-    <form method="POST" action="">
-        {{ form.hidden_tag() }}
-        <fieldset class="form-group">
-            <legend>Join Today</legend>
-            <div class="form-group">
-                {{ form.username.label(class="form-control-label") }}
-                {{ form.username(class="form-control form-control-lg") }}
-            </div>
-
-            <div class="form-group">
-                {{ form.email.label(class="form-control-label") }}
-                {{ form.email(class="form-control form-control-lg") }}
-            </div>
-
-            <div class="form-group">
-                {{ form.password.label(class="form-control-label") }}
-                {{ form.password(class="form-control form-control-lg") }}
-            </div>
-
-            <div class="form-group">
-                {{ form.confirm_password.label(class="form-control-label") }}
-                {{ form.confirm_password(class="form-control form-control-lg") }}
-            </div>
-
-        </fieldset>
-        <div class="form-group">
-            {{ form.submit(class="btn btn-outline-info") }}
-        </div>
-    </form>
-</div>
-
-{% endblock content %}
-``` 
+Implementation can be found over this [commit](https://github.com/csemanish12/flask_blog/commit/23fe03c9145edf536f340cbd851c644b3d6bb0ae)
