@@ -27,3 +27,5 @@ def login():
 ```
 * Don't forget to import LoginForm from our forms.py
 
+Implementation can be found over this [commit](https://github.com/csemanish12/flask_blog/commit/3ac0f39f9aba0d8803c14e7f30ee168bce05a9ce)
+
