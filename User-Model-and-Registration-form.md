@@ -39,7 +39,7 @@ Now that we have user model, we need to create a form so that user can sign up. 
 
 Install wtform using pip
 ```python
-pip install flask-wtforms
+pip install flask-wtf
 ```
 Now that we have installed wtform, we will create forms.py in our blog package to add all the forms needed for our project
 
