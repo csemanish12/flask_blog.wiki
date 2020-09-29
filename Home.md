@@ -4,4 +4,4 @@ Welcome to the flask_blog wiki!
 
 [User login](https://github.com/csemanish12/flask_blog/wiki/User-Login)
 
-[User logout]()
+[User logout](https://github.com/csemanish12/flask_blog/wiki/user-logout)
