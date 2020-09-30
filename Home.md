@@ -7,3 +7,5 @@ Welcome to the flask_blog wiki!
 [User logout](https://github.com/csemanish12/flask_blog/wiki/user-logout)
 
 [Login Required](https://github.com/csemanish12/flask_blog/wiki/login-required)
+
+[Update Navigation Bar](https://github.com/csemanish12/flask_blog/wiki/Update-Navigation-Bar)
