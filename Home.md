@@ -9,3 +9,5 @@ Welcome to the flask_blog wiki!
 [Login Required](https://github.com/csemanish12/flask_blog/wiki/login-required)
 
 [Update Navigation Bar](https://github.com/csemanish12/flask_blog/wiki/Update-Navigation-Bar)
+
+[User Profile](https://github.com/csemanish12/flask_blog/wiki/User-Profile)
