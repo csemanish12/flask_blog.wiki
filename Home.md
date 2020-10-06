@@ -11,3 +11,5 @@ Welcome to the flask_blog wiki!
 [Update Navigation Bar](https://github.com/csemanish12/flask_blog/wiki/Update-Navigation-Bar)
 
 [User Profile](https://github.com/csemanish12/flask_blog/wiki/User-Profile)
+
+[Posts](https://github.com/csemanish12/flask_blog/wiki/Posts)
