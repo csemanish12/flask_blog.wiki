@@ -3,3 +3,5 @@
 [Post Creation](https://github.com/csemanish12/flask_blog/wiki/Post-creation)
 
 [Post List](https://github.com/csemanish12/flask_blog/wiki/Post-List)
+
+[Post Detail](https://github.com/csemanish12/flask_blog/wiki/Post-Detail)
