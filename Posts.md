@@ -5,3 +5,5 @@
 [Post List](https://github.com/csemanish12/flask_blog/wiki/Post-List)
 
 [Post Detail](https://github.com/csemanish12/flask_blog/wiki/Post-Detail)
+
+[Post Update](https://github.com/csemanish12/flask_blog/wiki/Update-Post)
