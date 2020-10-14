@@ -1,5 +1,13 @@
 Welcome to the flask_blog wiki!
 
+[Project setup](https://github.com/csemanish12/flask_blog/wiki/Project-setup)
+
+[Routes](https://github.com/csemanish12/flask_blog/wiki/Getting-started-with-routes)
+
+[Templates](https://github.com/csemanish12/flask_blog/wiki/Templates)
+
+[Database Setup](https://github.com/csemanish12/flask_blog/wiki/Database-setup)
+
 [User Registration](https://github.com/csemanish12/flask_blog/wiki/User-Registration)
 
 [User login](https://github.com/csemanish12/flask_blog/wiki/User-Login)
