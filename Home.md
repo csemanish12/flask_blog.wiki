@@ -23,3 +23,5 @@ Welcome to the flask_blog wiki!
 [Posts](https://github.com/csemanish12/flask_blog/wiki/Posts)
 
 [Pagination](https://github.com/csemanish12/flask_blog/wiki/Pagination)
+
+[Search](https://github.com/csemanish12/flask_blog/wiki/Search)
